@@ -1,2 +1,18 @@
 # Python
 __pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# 虚拟环境与构建产物
+.venv/
+venv/
+build/
+dist/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+
+# 调查遗留：含官方应用副本，绝不入库、绝不打包
+official_inspection/
